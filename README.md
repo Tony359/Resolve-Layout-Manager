@@ -24,7 +24,7 @@ If you edit multicam videos with several cameras on screen at once (a big backgr
 
 - **DaVinci Resolve Studio** (the paid version), downloaded from Blackmagic Design's website. The free version and the Mac App Store version don't support script windows like this one.
 - **Python 3** from python.org (3.13 recommended; 3.14 also works on macOS).
-- macOS (tested) or Windows (should work, not yet tested).
+- Tested on **Resolve Studio 20** (macOS). It should also work on Resolve 21 and on Windows, but neither has been tested yet.
 
 ## Install
 

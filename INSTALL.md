@@ -6,7 +6,7 @@ You need:
 - **Python 3** (step 1).
 - The script (step 2).
 
-Windows: the script should work, but it hasn't been tested on Windows yet. Feedback welcome.
+Tested on **Resolve Studio 20** on macOS. It should also work on Resolve 21 and on Windows, but neither has been tested yet. Feedback welcome.
 
 ---
 
